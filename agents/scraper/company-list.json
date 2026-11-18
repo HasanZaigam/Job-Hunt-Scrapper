@@ -554,5 +554,14 @@
     "active": true,
     "source": "discovered",
     "discovered_at": "2026-11-13"
+  },
+  {
+    "name": "Jobgether",
+    "ats": "lever",
+    "ats_id": "jobgether",
+    "careers_url": "",
+    "active": true,
+    "source": "discovered",
+    "discovered_at": "2026-11-18"
   }
 ]
