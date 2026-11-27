@@ -563,5 +563,23 @@
     "active": true,
     "source": "discovered",
     "discovered_at": "2026-11-18"
+  },
+  {
+    "name": "Newsweek",
+    "ats": "greenhouse",
+    "ats_id": "newsweek",
+    "careers_url": "",
+    "active": true,
+    "source": "discovered",
+    "discovered_at": "2026-11-27"
+  },
+  {
+    "name": "Floqast",
+    "ats": "lever",
+    "ats_id": "floqast",
+    "careers_url": "",
+    "active": true,
+    "source": "discovered",
+    "discovered_at": "2026-11-27"
   }
 ]
