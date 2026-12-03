@@ -581,5 +581,23 @@
     "active": true,
     "source": "discovered",
     "discovered_at": "2026-11-27"
+  },
+  {
+    "name": "Opensesame",
+    "ats": "greenhouse",
+    "ats_id": "opensesame",
+    "careers_url": "",
+    "active": true,
+    "source": "discovered",
+    "discovered_at": "2026-12-03"
+  },
+  {
+    "name": "Heraldapi",
+    "ats": "greenhouse",
+    "ats_id": "heraldapi",
+    "careers_url": "",
+    "active": true,
+    "source": "discovered",
+    "discovered_at": "2026-12-03"
   }
 ]
